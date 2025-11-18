@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Espectáculo de Fuegos Artificiales Navideños</title>
+    <link rel="stylesheet" href="fireworks.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="decorations">
+        <div class="decoration-container" style="top: 10%; left: 5%; transform: rotate(-10deg);">
+            <div class="decoration-box">
+                <img src="./media/img/transparent-wooden-board-cartoon-white-dog-snowboarding-in-mid-air661f20df455af6.87610777-removebg-preview.png" alt="Christmas Ornament" class="decoration-img">
+                <div class="decoration-glow"></div>
+            </div>
+        </div>
+        <div class="decoration-container" style="top: 20%; right: 10%; transform: rotate(15deg);">
+            <div class="decoration-box">
+                <img src="./media/img/transparent-snoopy-cartoon-dog-from-peanuts-wearing-hat661eb11e2d66e6.68543473-removebg-preview.png" class="decoration-img">
+            </div>
+        </div>
+        <div class="decoration-container" style="bottom: 20%; left: 15%; transform: rotate(5deg);">
+            <div class="decoration-box">
+                <img src="./media/img/png-clipart-snoopy-thumbnail-removebg-preview.png" alt="Gift Box" class="decoration-img">
+                <div class="decoration-glow"></div>
+            </div>
+        </div>
+        <div class="decoration-container" style="top: 60%; right: 20%; transform: rotate(-15deg);">
+            <div class="decoration-box">
+                <img src="./media/img/transparent-snoopy-snoops-universe-king-with-serious-expression661e931d64f095.24755955-removebg-preview.png" alt="Candy Cane" class="decoration-img">
+                <div class="decoration-glow"></div>
+            </div>
+        </div>
+        <div class="decoration-container" style="bottom: 10%; right: 10%; transform: rotate(10deg);">
+            <div class="decoration-box">
+                <img src="./media/img/Snoopy-Christmas-Transparent-removebg-preview.png" alt="Santa Hat" class="decoration-img">
+                <div class="decoration-glow"></div>
+            </div>
+        </div>
+    </div>
+    
+    <canvas id="fireworksCanvas"></canvas>
+    <div class="info-text" id="infoText">¡Click o presiona para iniciar el show navideño!</div>
+
+    <!-- Audio para música de fondo navideña -->
+    <audio id="backgroundMusic" loop>
+        <source src="media/audio/background_music.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+
+    <!-- Tone.js library for audio generation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.7.77/Tone.js"></script>
+    <script src="fireworks.js"></script>
+</body>
+</html>
